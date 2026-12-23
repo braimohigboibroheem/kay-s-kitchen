@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#8b2415">
+<meta name="description" content="Explore Kay's Kitchen's weekly menu of homemade Nigerian delicacies in Lagos. Customise your meal and request your order on WhatsApp.">
+<title>Kay's Kitchen | Homemade Nigerian Delicacies</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+<div class="nav wrap">
+<a class="brand" href="#home" aria-label="Kay's Kitchen home"><span class="brand-mark" aria-hidden="true">K.</span><span>Kay's<span class="brand-accent"> Kitchen</span><small>HOMEMADE NIGERIAN FOOD</small></span></a>
+<nav aria-label="Main navigation"><a href="#menu">The menu</a><a href="#weekly">Weekly specials</a><a href="#story">Our story</a></nav>
+<div class="nav-actions"><a class="phone hide-small" href="tel:+2349064108875">Call us</a><button class="cart-button" id="cartOpen" aria-label="Open order basket"> <span class="basket-icon" aria-hidden="true">▤</span> <span>My order</span><b id="cartCount">0</b></button></div>
+</div>
+</header>
+<main id="home">
+<section class="hero wrap">
+<div class="hero-copy">
+<div class="eyebrow"><span></span> LAGOS, NIGERIA</div>
+<h1>Some cravings<br>only <em>home</em><br>can satisfy.</h1>
+<p>Bold spices. Real portions. Pure satisfaction. Discover the familiar taste of authentic homemade Nigerian food.</p>
+<div class="actions"><a class="btn primary" href="#weekly">Explore today's menu</a><a class="btn outline" href="https://wa.me/2349064108875" target="_blank" rel="noopener">WhatsApp us</a></div>
+<div class="hero-note"><span>✦</span> Good food. No long talk.</div>
+</div>
+<div class="hero-visual">
+<div class="hero-food" role="img" aria-label="Kay's Kitchen rice and grilled chicken"></div>
+<div class="photo-tag"><span>FROM KAY'S KITCHEN</span><strong>Made for your cravings.</strong></div>
+<div class="round-stamp">CRAVE IT.<br>ORDER IT.<br>LOVE IT.</div>
+</div>
+</section>
+<div class="promise"><div class="wrap promise-inner"><span>Bold Nigerian flavours</span><i>✦</i><span>Homemade goodness</span><i>✦</i><span>Customise your plate</span><i>✦</i><span>Order via WhatsApp</span></div></div>
+
+<section class="wrap section" id="weekly">
+<div class="section-head"><div><p class="kicker">THE WEEKLY KITCHEN</p><h2>What's cooking today?</h2></div><p>A different reason to crave Kay's Kitchen, every day of the week.</p></div>
+<div class="days" id="days" aria-label="Select a day of the week"></div>
+<div class="daily" id="daily"></div>
+<div class="note"><span>ⓘ</span> Menu follows the weekly schedule. Availability, prices and delivery arrangements are confirmed directly with Kay's Kitchen.</div>
+</section>
+<section class="menu-area" id="menu"><div class="wrap section">
+<div class="section-head"><div><p class="kicker">FIND YOUR FAVOURITE</p><h2>Made to make you hungry.</h2></div><p>From the first spoon to the last bite, it's that familiar taste that hits every time.</p></div>
+<div class="menu-controls"><div class="filters" id="filters" aria-label="Filter meals"></div><label class="search"><span aria-hidden="true">⌕</span><input id="search" placeholder="Search meals..." type="search" aria-label="Search meals"></label></div>
+<div id="menuGrid" class="menu-grid"></div>
+</div></section>
+<section class="wrap section order-steps">
+<div><p class="kicker">FROM OUR KITCHEN TO YOU</p><h2>Good food, simply.</h2></div>
+<div class="steps"><article><span class="step-icon">01</span><h3>Find your craving</h3><p>Browse our weekly specials and signature Nigerian delicacies.</p></article><article><span class="step-icon">02</span><h3>Make it yours</h3><p>Choose your sides, proteins and any special instructions.</p></article><article><span class="step-icon">03</span><h3>Send your order</h3><p>Confirm your meal, price and fulfilment directly on WhatsApp.</p></article></div>
+</section>
+<section id="story" class="story"><div class="wrap story-grid"><div class="story-photo"><div class="story-image" role="img" aria-label="Woman enjoying food from Kay's Kitchen"></div><span>Real food. Real comfort.</span></div><div class="story-copy"><p class="kicker">A LITTLE TASTE OF HOME</p><h2>Food that feels like <em>home.</em></h2><p>At Kay's Kitchen, it's about more than what's on your plate. It's the comfort of familiar flavours, the joy of a satisfying portion, and the taste of Nigerian home cooking.</p><p>From spicy peppersoup to rich Efo Riro, we bring the flavours you know and love to every craving.</p><a class="btn gold" href="#menu">Find your next meal</a></div></div></section>
+<section class="wrap section bulk"><div><p class="kicker">SOMETHING SPECIAL?</p><h2>Let’s talk food.</h2><p>Planning a gathering, ordering for a group, or craving a special protein like snail? Ask us about a custom order.</p></div><button class="btn primary" id="bulkOpen">Request a special order</button></section>
+<section class="wrap section gallery-section"><div class="section-head"><div><p class="kicker">A LOOK INSIDE</p><h2>Cravings, captured.</h2></div><a href="https://www.instagram.com/kays._kitchen_/" target="_blank" rel="noopener" class="inline-link">Follow on Instagram</a></div><div class="gallery" id="gallery"></div></section>
+<section class="wrap section faq"><div><p class="kicker">GOOD TO KNOW</p><h2>Before you order.</h2></div><div>
+<details><summary>How do I place an order?</summary><p>Choose a meal, customise your plate and add it to your order. Review your selection and send it to Kay's Kitchen via WhatsApp for confirmation.</p></details>
+<details><summary>Can I order a meal from another day?</summary><p>You can send a request ahead of time. Kay's Kitchen will confirm availability and the preferred date on WhatsApp.</p></details>
+<details><summary>How much do meals and delivery cost?</summary><p>Prices and delivery arrangements are confirmed by Kay's Kitchen when you submit your order request. Extra proteins attract additional cost.</p></details>
+<details><summary>Can I request a special protein or note an allergy?</summary><p>Yes. Add any special requests or allergy information when customising your meal. Please confirm ingredients and suitability directly with the kitchen before ordering.</p></details>
+</div></section>
+</main>
+<footer><div class="wrap footer-grid"><div><a href="#home" class="footer-brand">Kay's <em>Kitchen.</em></a><p>Crave it. Order it. Love it.</p><p>Homemade Nigerian delicacies · Lagos State</p></div><div><h3>Explore</h3><a href="#weekly">Weekly specials</a><a href="#menu">Our menu</a><a href="#story">Our story</a></div><div><h3>Let's connect</h3><a href="tel:+2349064108875">+234 906 410 8875</a><a href="https://wa.me/2349064108875" target="_blank" rel="noopener">WhatsApp</a><a href="https://www.instagram.com/kays._kitchen_/" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@kays._kitchen._" target="_blank" rel="noopener">TikTok</a></div></div><div class="wrap footer-bottom"><span>© <span id="year"></span> Kay's Kitchen.</span><span>Your order details are shared with the kitchen only when you choose to send them.</span></div></footer>
+<div class="mobile-bar"><a href="#weekly">Today's menu</a><button id="mobileCart">My order <b id="mobileCount">0</b></button></div>
+<dialog id="mealDialog" class="modal"><form id="mealForm"><div class="modal-top"><div><p class="kicker">BUILD YOUR PLATE</p><h2 id="mealTitle"></h2></div><button type="button" class="close" data-close="mealDialog" aria-label="Close">×</button></div><div id="mealBody"></div><div class="modal-actions"><p>Price and availability confirmed by the kitchen.</p><button class="btn primary full" type="submit" id="addBtn">Add to my order</button></div></form></dialog>
+<dialog id="cartDialog" class="drawer"><div class="modal-top"><div><p class="kicker">YOUR ORDER</p><h2>Order basket</h2></div><button class="close" data-close="cartDialog" aria-label="Close">×</button></div><div id="cartItems"></div><form id="checkoutForm" hidden><h3>Delivery / collection details</h3><label>Your name<input name="name" required autocomplete="name" placeholder="Full name"></label><label>Preferred arrangement<select name="method"><option>Delivery enquiry</option><option>Collection enquiry</option><option>Confirm with kitchen</option></select></label><label>Area / address (if applicable)<input name="address" autocomplete="street-address" placeholder="Location in Lagos"></label><label>Additional instructions<textarea name="notes" placeholder="Anything else we should know?"></textarea></label><div class="price-summary"><strong>Total</strong><span>Confirmed on WhatsApp</span></div><p class="fine">Your order is a request, not a confirmed payment or booking. You'll review and send the message in WhatsApp.</p><button class="btn primary full" type="submit">Continue to WhatsApp</button></form></dialog>
+<dialog id="bulkDialog" class="modal"><form id="bulkForm"><div class="modal-top"><div><p class="kicker">SPECIAL REQUEST</p><h2>Tell us what you need.</h2></div><button class="close" data-close="bulkDialog" type="button" aria-label="Close">×</button></div><label>Name<input required name="name" placeholder="Your name"></label><label>Request type<select name="type"><option>Group or bulk meal enquiry</option><option>Special protein</option><option>Custom meal</option><option>Other</option></select></label><label>Preferred date<input type="date" name="date"></label><label>Details<textarea name="details" required placeholder="Meals, quantity, location, occasion, etc."></textarea></label><p class="fine">Special orders are subject to availability and quotation.</p><button type="submit" class="btn primary full">Send enquiry on WhatsApp</button></form></dialog>
+<dialog id="imageDialog" class="image-dialog"><button class="close image-close" data-close="imageDialog" aria-label="Close">×</button><img id="galleryPreview" alt="Kay's Kitchen brand artwork"></dialog>
+<div class="toast" id="toast" role="status"></div>
+<script src="app.js" defer></script>
+</body>
+</html>
